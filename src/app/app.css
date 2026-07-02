@@ -1,0 +1,15 @@
+:host {
+	display: block;
+	min-height: 100dvh;
+}
+
+.app-shell {
+	min-height: 100dvh;
+	display: grid;
+	place-items: center;
+	padding: 1rem;
+	background:
+		radial-gradient(circle at 12% 18%, rgba(7, 94, 84, 0.18), transparent 40%),
+		radial-gradient(circle at 90% 95%, rgba(37, 211, 102, 0.2), transparent 35%),
+		linear-gradient(180deg, #d6e6e3 0%, #c4d8d4 100%);
+}

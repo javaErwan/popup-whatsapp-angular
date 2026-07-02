@@ -1,0 +1,20 @@
+<section
+	class="whatsapp-shell"
+	aria-label="Fenetre de messagerie WhatsApp"
+	(pointerdown)="onPointerDown($event)"
+>
+	<header class="chat-header">
+		<div class="avatar">{{ userName.charAt(0) }}</div>
+		<div class="header-meta">
+			<p class="user-name">{{ userName }}</p>
+			<p class="status">En ligne</p>
+		</div>
+	</header>
+
+	<div class="chat-body">
+		<article class="message-bubble" aria-label="Message">
+			<p class="message-text">{{ message }}</p>
+			<time class="message-date" [attr.datetime]="formattedDate">{{ formattedDate }}</time>
+		</article>
+	</div>
+</section>
